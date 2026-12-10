@@ -3454,6 +3454,7 @@ GameObject:
   - component: {fileID: 1992963505}
   - component: {fileID: 1992963504}
   - component: {fileID: 1992963506}
+  - component: {fileID: 1992963507}
   m_Layer: 21
   m_Name: MultiplayerLevelManager
   m_TagString: Untagged
@@ -3558,6 +3559,21 @@ MonoBehaviour:
     UnloadMethod: 2
     AntiSpillSceneName: 
   SetPlayerAsFeedbackRangeCenter: 0
+--- !u!114 &1992963507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1992963503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1debf174a1a149bd88707dcc215105f1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::LevelCompleteOnMeeting
+  nextLevelName: J_Level2
+  timer: {fileID: 616024577}
+  contactTolerance: 0.02
 --- !u!4 &1992963505
 Transform:
   m_ObjectHideFlags: 0

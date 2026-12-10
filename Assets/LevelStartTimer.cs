@@ -28,6 +28,8 @@ public class LevelStartTimer : MonoBehaviour
     private bool _isRunning = false;
     private bool _hasFinished = false;
 
+    public bool HasFinished => _hasFinished;
+
     private void Start()
     {
         _currentTime = startingSeconds;

@@ -224,4 +224,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/CorgiEngine/ThirdParty/MoreMountains/MMTools/Tools/MMSceneLoading/LoadingScreens/MMAdditiveLoadingScreenSimple.unity
     guid: 945e5b97212e8e74ebcd35bddde3970c
+  - enabled: 1
+    path: Assets/00. Levels/J_Level1.unity
+    guid: 39a90d0a369fb3646bdf296d7d724303
+  - enabled: 1
+    path: Assets/00. Levels/J_Level2.unity
+    guid: 8e060848c3d8bad41a09dd646e77b7be
   m_configObjects: {}
